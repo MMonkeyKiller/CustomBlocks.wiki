@@ -21,4 +21,4 @@ This plugin needs a resourcepack with the textures to work. Also, you can downlo
 3. In your IDE, check the maven dependencies
 4. Build the jar file
 
-Ok! Now you have the plugin installed and running in your server! Please, read the [Getting Started](GettingStarted) page to start using this plugin.
+Ok! Now you have the plugin installed and running in your server! Please, read the [Getting Started](https://github.com/MMonkeyKiller/CustomBlocks/wiki/es/GettingStarted) page to start using this plugin.

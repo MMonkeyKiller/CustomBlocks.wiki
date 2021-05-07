@@ -21,4 +21,4 @@ Este plugin requiere de un resourcepack con las texturas para funcionar. Tambié
 3. En tu IDE de preferencia, asegurate que reconoce la dependencia `Spigot`
 4. Compila el proyecto en un .jar
 
-Listo! Ya instalaste en plugin y está corriendo en tu servidor! Asegúrate de haber visto el apartado [empezando](GettingStarted) para empezar a utilizar el plugin.
+Listo! Ya instalaste en plugin y está corriendo en tu servidor! Asegúrate de haber visto el apartado [empezando](https://github.com/MMonkeyKiller/CustomBlocks/wiki/es/GettingStarted) para empezar a utilizar el plugin.
