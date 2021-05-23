@@ -20,6 +20,14 @@ Command: `cblocks` (`cbks`)
 
 ## Configuration
 
+### Prefixes & GUI Title
+```yml
+prefixes:
+  prefix: "&eCustomBlocks&8> &7"  # Main prefix
+  warn: "&eWarning &8> &7"  # Warning prefix
+gui_title: "&6Custom Blocks GUI"  # Custom Block Selection GUI Title
+```
+
 The configuration file can be found at `/CustomBlocks/config.yml`, we're going to explain all the cofigurable options
 
 ### Blocks
@@ -27,6 +35,7 @@ The configuration file can be found at `/CustomBlocks/config.yml`, we're going t
 blocks: # Custom Block list
   - id: "customblocks:example" # custom block id
     itemModelData: 1001 # itemModelData of block item
+    cbItem: GUNPOWDER   # (optional) Sets the item material used for the custom block
     instrument: BANJO #
     note: 1 #           instrument, note y powered are the options to set the texture to the block
     powered: false #
@@ -35,7 +44,7 @@ blocks: # Custom Block list
 ### Item Material
 
 ```yml
-cb_item_material: PAPER # The item material used to make all the Custom Block items
+cb_item_material: PAPER # The item material used to make all the Custom Block items, this can be overwritted by the cbItem block propierty
 ```
 
 ### Clickable Materials
