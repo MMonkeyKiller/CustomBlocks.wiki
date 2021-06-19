@@ -11,13 +11,13 @@ Este plugin requiere de un resourcepack con las texturas para funcionar. Tambié
 ## Instalación
 > El proyeto actualmente está en **desarrollo** y **puede contener bugs**. Cualquier contribución al código debe seguir la especificación de [all-contributors](https://allcontributors.org/).
 
-1. Descarga el plugin desde la pestaña [releases](https://github.com/MMonkeyKiller/CustomBlocks/releases) y selecciona la última versión (Proximamente en Spigot)
-2. Descarga [NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/) y agrégalo en la carpeta `/plugins` de tu servidor (junto con CustomBlocks)
+1. Descarga el plugin desde la pestaña [releases](https://github.com/MMonkeyKiller/CustomBlocks/releases) y selecciona la última versión (Próximamente en Spigot)
+2. Descarga [NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/) y agrégalo en la carpeta `/plugins` de tu servidor (junto con el jar de CustomBlocks)
 3. Ejecuta tu servidor (no olvides utilizar el resourcepack correspondiente)
 
 ### Como compilar (para desarrolladores)
 1. Clona este repositorio y navega hasta esa carpeta
-2. Descarga [BuildTools](https://www.spigotmc.org/wiki/buildtools/) y compila la versión 1.16.5 con `java -jar <buildtools jar file>.jar --rev 1.16.5` (esto añade a tu repositorio maven local las dependencias NMS necesarias)
+2. ~~Descarga [BuildTools](https://www.spigotmc.org/wiki/buildtools/) y compila la versión 1.16.5 con `java -jar <buildtools jar file>.jar --rev 1.16.5` (esto añade a tu repositorio maven local las dependencias NMS necesarias)~~
 3. En tu IDE de preferencia, asegurate que reconoce la dependencia `Spigot`
 4. Compila el proyecto en un .jar
 
