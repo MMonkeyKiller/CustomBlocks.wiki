@@ -3,7 +3,7 @@ CustomBlocks es un proyecto **open-source**, que te permite agregar tus propios 
 Está inspirado en el sistema de bloques de **Origin Realms**.
 
 ## Compatibilidad
-Tiene soporte con **Spigot y PaperMC**, de momento solo **1.16.5 en adelante**. Requiere de **NBTAPI** y tiene soporte experimental con **WorldEdit**.
+Tiene soporte con **Spigot y PaperMC**, actualmente **1.14.x - 1.17.x (y 1.18.x de forma experimental)**. Requiere de **NBTAPI** y tiene soporte experimental con **WorldEdit**.
 
 Este plugin requiere de un resourcepack con las texturas para funcionar. También puedes descargar el fichero de demostración [aquí](https://github.com/MMonkeyKiller/CustomBlocks/blob/dev/1.16.2-1.16.5-resourcepack-example.zip?raw=true) (Contiene una explicación de cada componente del resourcepack).
 > **Importante!** Este plugin inutilizará los noteblocks del servidor, si no los necesitas puedes continuar, ASEGURATE DE QUE EN EL MUNDO NO HAYA NIGÚN NOTEBLOCK O EL PLUGIN LO CONVERTIRÁ AUTOMATICAMENTE A SU BLOQUE CUSTOM CORRESPONDIENTE
