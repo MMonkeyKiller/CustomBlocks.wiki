@@ -92,21 +92,51 @@ public class myEpicBlock extends CustomBlock {
 }
 ```
 
-y lo añadiremos al registro
+También crearemos un bloque direccional (actualmente solo disponible usando la API). Necesitamos crear una clase hija de `DirectionalCustomBlock`
+
+> Los bloques direccionales aún estan siendo diseñados, quizas la forma de crear uno cambie en el futuro
+
+```java
+public class myDirectionalBlock extends DirectionalCustomBlock {
+	public myDirectionalBlock() throws Exception {
+		// On directional blocks, the instrument, the pitch, and the powered state will be overwritten by the directional variants, you can put any value on these fields
+		super("myplugin:my_directional_block", 1001, Instrument.BANJO, 2, false, new HashMap<BlockFace CustomBlockData>() {{
+            put(BlockFace.NORTH, new CustomBlockData(Instrument.BANJO, 2, false));
+            put(BlockFace.SOUTH, new CustomBlockData(Instrument.BANJO, 3, false));
+            put(BlockFace.EAST,  new CustomBlockData(Instrument.BANJO, 4, false));
+            put(BlockFace.WEST,  new CustomBlockData(Instrument.BANJO, 5, false));
+            put(BlockFace.UP,    new CustomBlockData(Instrument.BANJO, 6, false));
+            put(BlockFace.DOWN,  new CustomBlockData(Instrument.BANJO, 7, false));
+        }});
+		//	id, modelData, instrument, pitch, powered, [item material]
+	}
+}
+```
+
+La forma de crearlos es un poco diferente a la de un bloque simple. En el momento de llamar al constructor, se te pedirán el instrumento, el tono y el estado de alimentación. Esto no importa ya que luego será sobreescrito por la variación según la orientación.
+
+Se agregó un nuevo parámetro obligatorio en el constructor, un `HashMap<BlockFace, CustomBlockData>`, que deberá de tener un `CustomBlockData` asignado para `NORTH, SOUTH, EAST, WEST, UP, DOWN`.
+
+
+
+Luego de crear una clase para cada bloque, los añadiremos al registro
 
 ```java
 public void registerCBlocks() {
 	CustomBlocksAPI api = new CustomBlocksAPI();
     api.clearRegistry();
 	try {
-		api.register(new myEpicBlock());
+		api.register(
+			new myEpicBlock(),
+			new myDirectionalBlock()
+		);
 	} catch (Exception ex) {
 		e.printStackTrace();
 	}
 }
 ```
 
-También podemos añadirle una función al hacerle click derecho
+También podemos añadirle una función al hacerle click derecho, por ejemplo:
 
 ```java
 public class myEpicBlock extends CustomBlock implements Interactable {
